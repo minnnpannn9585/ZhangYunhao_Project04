@@ -1,0 +1,64 @@
+{
+  "resource": "retexture",
+  "task": {
+    "id": "01a1ee8a-ef83-70ce-892a-5e44cb6a062d",
+    "type": "retexture",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795003447858,
+    "started_at": 1795003447871,
+    "finished_at": 1795003482801,
+    "expires_at": 1795262682801,
+    "task_error": null,
+    "model_urls": {
+      "fbx": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1ee8a-ef83-70ce-892a-5e44cb6a062d/output/model.fbx?Expires=1795262682&Signature=T4mmTcl8OJT2rzxF29RxYe9TLF4Btz4gL3u9w7iVaN0QZ7DbcD6zP~DqMHJb4hkWvFpS3HDqbUUpSiOgFWcPxRpLb4FAx84yzz~4QIcznFjcmYEJyurmWIFGU-V7xi284LmTU9UVzzGkF8TawJxmMPLxKh3PZcBX87yskf-X0j3l475I9WY5Kt-VZVCEc513Doqh2TPLMiIQ5LthFqhWv4OgoHAIDm1dxkMCq~s~v9oaeh3EVVpwfAhvXIhLRoDbReTdE8~FYTvcrCpi-BRRv4issYUjVPWdm-Q7~DFKYewYzHDGGr5AZ1GO~0WvS1zAOOnMI4mRBM2fpqRLOXBEyw__&Key-Pair-Id=K2MC024MMSBJRB"
+    },
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1ee8a-ef83-70ce-892a-5e44cb6a062d/output/texture_0.png?Expires=1795262682&Signature=IDuk7au0NDfc9t9gavZPtBqHCUKRgUqtAdRFVfd5HsudozmeDj0isxOapFZOJ7MTfjtq3aaE6BJZ94YRTnxPDfOhLV9Nz6vIMpqZQFv~pHrjCKN0sPyaSfPxpkjaffYJXcPxGJ-lxgzaMbp8tq5gs96QLqwgZfWG4SesOLJmdRcS4bbbq4HKHDtZ7JoeIV7IwZX-W6Qf~2oVRpKAzimsXibfq4XGb3SzGQCBt~ObTNK-od2c-OBrTrHfJ1XYdT2-REVeoRDsQdz5OB61yMYYfwtfrpIy1jbB-fYhWDuZhzUi~QhAfajwMo4F~YH82wREvf1skA3D5soA5NkVsTLmRg__&Key-Pair-Id=K2MC024MMSBJRB",
+        "metallic": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1ee8a-ef83-70ce-892a-5e44cb6a062d/output/texture_0_metallic.png?Expires=1795262682&Signature=vFw01OnLe3LXCeAHc9Zu0RSryT0t5PdqPhI~uPfOEHQF-A9qi5FDRk8zVNeGNupg9kY7Sub-ePklFBMYPLtTZBF~YbXXrRsGiayBwFLcFWlt5HsTtT7kIkecFP~uEdEJ0O8ZLXNzXcdasdQQ4LmBxnLyROURw9jDl2B~kbDFuxkmhCoG8h2Vva1lWD9WHbJ2VIUZrMWf6pWoQg14P6BdkwUSg0biVX~M8lObTFdbyRFaRy32-UAbwlKrIwtKrC8~PmC2ISYWlamJuinlAvcTBfgWU~3HyOMhT4ICFbTZE~mFRuXIKBWo02DeQTEIl5MOtUoBzLgoIXZLRdTBcYg7eg__&Key-Pair-Id=K2MC024MMSBJRB",
+        "normal": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1ee8a-ef83-70ce-892a-5e44cb6a062d/output/texture_0_normal.png?Expires=1795262682&Signature=j-wB2yH7BfCSYQFPbmmqpKMLqLDCGk8zjND7GIlFh5FcuVETlbEdyPD2i4EmdeVEB16LHa2k86uFzf5J3zACry9Zh1r8JU9OLEX8bUY5GivGUqQ0slK3VRlDLIbXkKgLDBg35Zgtl2jDgX~xbzc-NfzyGOQ3UYVcn~5a0wjVrnOBLpAWK52b2v41HUVH5MxyVRvQUO5Ah7UP1LB1z4x4dVmunTr5ZXBv5rjNcBIIaoGeH-3bD3jByqHOQeFPDRdu4w9cVfilPtifO4VvhM1LeyM5wdfV8qWr-ZX2G5JI4F~JJvcz3SgtGPFbCNWi9lekLhifTN2HngA9q96ozIjmTw__&Key-Pair-Id=K2MC024MMSBJRB",
+        "roughness": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1ee8a-ef83-70ce-892a-5e44cb6a062d/output/texture_0_roughness.png?Expires=1795262682&Signature=NSQAcJpeF38bjuJMfBNhewfd9xK91P~O7uyZyyga5WlM~ichP-N1ezRX1obFwxck8i4bhzmX142kwCV6zSFGgJKMlqAUvRs9yIbHozdZWztqJqyGnUJ~IuV6yuSpqmGYzLhjZz8hUOPHSUC8GzG3trpBSEee9lfJj12niTGSCmYsP0NhihJ9CYpyRgg3PJ80CcaCn1Ea0Hp9WmMaxJcxy-3HdpWKMKilYrPm1E0mLXGJ0spu4EpPAIgeUdtp~L5g1LEtlPVLaT9riS1SEI9sA-ZocUkL~K02bexOaVEKevbQPPX7H6~6rJkv-q715RV~nNuHbQ3fNT9GZp94iTopfg__&Key-Pair-Id=K2MC024MMSBJRB"
+      }
+    ],
+    "thumbnail_url": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1ee8a-ef83-70ce-892a-5e44cb6a062d/output/preview.png?Expires=1795262682&Signature=dg1Dhk2n~siVvcyg1EBEhavQdWFJmNDarBlcRtjQM7Zax4AFVdXi1-DxHz9oUEhULqmXLbh5DmZzwoE-fBI3hVUJvIyuKP0103QuqdWMp-abwv4CzvzrLd0i6Geyg6220BBqBCiUMrCIhzKSe3RbYHzkW9bdHH8YifVHgLtiSDTMN-pL0j8fb~ilK7tF1~WJqU~imCaBRW1dO~DvYSMGPCRcRNUP9NYT3H2CwrMOnafYMf-EEGR~bPW1rmGtLEA9TYAVLfISvI614pFAJ-rsFmi9bI~zHQtYt3Pm12RTGm3vWGDdH2y2p8kB-NEiKQXM5pZBNPjRu-8wyqvgGFlrWA__&Key-Pair-Id=K2MC024MMSBJRB",
+    "consumed_credits": 10,
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "text_style_prompt": "pure white marble, solid white marble slabs and fluted columns, plain square capitals, square plinths, one floor, no color, no gold, no brick",
+    "image_style_url": "",
+    "art_style": "realistic",
+    "object_prompt": "",
+    "style_prompt": "",
+    "negative_prompt": "",
+    "model_url": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1ee8a-ef83-70ce-892a-5e44cb6a062d/output/model.glb?Expires=1795262682&Signature=DnrbGYNsTMfb1p088XZ09Chbj7poSPPLKScNibCrd6rCMyRt50CUT0uRc6f5tDsT3HZorGtW8Rd~m9VE8ub4WJ6Uy2ax3a3cZTu48ClFD6SJp7mT4WCFTMXl9KhZ2FnSEcEJteTTs9xQ6FEWTt-Zsf2pZOcHwXAhRIhwIL2~4cmpQw89PSy9ZgdnsVH9Ff2-9K2y8a8SzK2h~twZMBvDJZ5to~43bBigEF1rXV4PsUSRB9lOm1KwI-FK7~qcrNYuNmQe1r7w914483F66xmTdrXxV6tylSPi3nVIMmrnS8GB0AZSsFwLZX1najvUsSmB4Mn6Hv6ST4mk9McH5vXRjw__&Key-Pair-Id=K2MC024MMSBJRB"
+  },
+  "saved_files": [
+    "E:\\ZhangYunhao_Project04\\Assets\\Game\\Models\\Roman\\TempleMarble.fbx"
+  ],
+  "skipped": [
+    {
+      "key": "thumbnail.primary",
+      "reason": "not_selected"
+    },
+    {
+      "key": "texture.0.base_color",
+      "reason": "not_selected"
+    },
+    {
+      "key": "texture.0.metallic",
+      "reason": "not_selected"
+    },
+    {
+      "key": "texture.0.normal",
+      "reason": "not_selected"
+    },
+    {
+      "key": "texture.0.roughness",
+      "reason": "not_selected"
+    }
+  ],
+  "downloaded_at": "2026-11-18T12:05:31.822Z"
+}

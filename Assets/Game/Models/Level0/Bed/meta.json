@@ -1,0 +1,42 @@
+{
+  "resource": "image-to-3d",
+  "task": {
+    "id": "01a1f324-7dbd-7611-8384-f036d2d3a864",
+    "type": "image-to-3d",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795080618578,
+    "started_at": 1795080618591,
+    "finished_at": 1795080635494,
+    "expires_at": 1795339835494,
+    "task_error": null,
+    "model_urls": {
+      "fbx": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1f324-7dbd-7611-8384-f036d2d3a864/output/model.fbx?Expires=1795339835&Signature=WMLwf50Z3ayWdNs-4d2K4aGUqRbGxVhuaHOKkOS3~wtj57GHPLCLMIOI7F8hgPqMvqLB-7-16dB-IP2soOHsf265pnXSNl23BX-cnJokL6p6SFGbqmSLk6D5sCNRFMowpmWxljEOd1jh0O3nRpIdJk5cJh3qeyhxWs9Y~bVvueZYgZ8fSleEbTMjG7N2H2ASXsOX0igSFtBq~WM3TDAJtGnX1MueE1UuVU24MGd-G4UNyR2ywas-Hllld-7Q2HIkPUaXW1d4MVbgdMFQVzWdOySGNuL6qGiQU5KiHzMO1qU9bHsXQr4MYAAj2t-Cz2HcZWM3RP1uL9wt0WBLg9h5dQ__&Key-Pair-Id=K2MC024MMSBJRB"
+    },
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1f324-7dbd-7611-8384-f036d2d3a864/output/texture_0.png?Expires=1795339835&Signature=kxrRdaaN4hCh3BPvOEIdja69cID2X-tA5czSYaflx9ZuQCjpiNIm3OcOVWSYc0JDKNKQvqkt19-w~Yp2G7trNRmWcdBAPVWNsjeePhlomC08WyE3O1HCRLgQ5o~BKYzaL38I2Cs-TwEJDbAGZ7EfSpMezAsoHoAua9zc7YH0lYAzayEPPLkN4GBBHTqWCi75k0ElQJ82YvutkOEUvEYu0PXHPqLqryV1xSHlLaRKSxj~nh2XmDoADMfG7B0t-cdm95oa3f68CMdbbUjpI5lryd10LN81oHgdN6f1Bj252S-ahEWb-2VEfI4YyJU6YlfylIGtaAqEtS46ddiiaeWkuA__&Key-Pair-Id=K2MC024MMSBJRB"
+      }
+    ],
+    "thumbnail_url": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1f324-7dbd-7611-8384-f036d2d3a864/output/preview.png?Expires=1795339835&Signature=pBpioQvMj5IczL2LTveieqMSQ2Ov1pGf-s-RkbOF9mNDrYVHW244BMuc6h1BYBYqPC2ePTJ-qMUmwXxiqZRFHw5dhRwKMvjhADsrXO8JF2LLBxjuRniOo~HnAC-VLo2epf29GQaOIStjrNVi6pTL3Qsfs20a07KXvb~BMck32vh~ESxlvCbsHHSX8cI7TGSITisdgJUo0gh5Spi8qrVcobIxAY7V1hpus5zhFpUxzbhvjP5MFzofdBtdj9QKHaRo6GwfUrKdm0~ioqSXVDHY5W8E1SGqw2wb1~XzhYrS1I~p1r0ewDM0EKVtMt5LKxcDI3g7RqLF3-AQT~kFLslTEQ__&Key-Pair-Id=K2MC024MMSBJRB",
+    "consumed_credits": 15,
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "text_style_prompt": "",
+    "image_style_url": "",
+    "art_style": "",
+    "object_prompt": "",
+    "style_prompt": "",
+    "negative_prompt": "",
+    "model_url": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a1f324-7dbd-7611-8384-f036d2d3a864/output/model.glb?Expires=1795339835&Signature=cjQtTGBSuFSDSj6Cd0Mn0mqQxKyZhcwaWcJJ9VNyep21nXem07qigvd~hfzChZStF0NdH-IC6-nj5o5fqD7TDMG13jt2AEUmIq~nFvyc51XGMuZOQadBee~Qr3Hr9wtavN2-KPDYqGa9L9-xg1xjtLaSYTPsuelDvDi8pWhHPM4LtWjQq~Xy7kLT0bQtRtLcEPEa4QLFRPip-UcgDq6X9DeCwExfoSfw4AGkIndRAmRdDOXVmvvIVtyr~Z32ARsxdCgYvgTqjiy7F78kqAEZbCc9nm~5taSnYGIfnZhrfaY3~uoDQdU60Wq5i642AmeKCyqYfAk93DgpaQBFwYjISg__&Key-Pair-Id=K2MC024MMSBJRB"
+  },
+  "saved_files": [
+    "E:\\ZhangYunhao_Project04\\Assets\\Game\\Models\\Level0\\Bed\\model.fbx",
+    "E:\\ZhangYunhao_Project04\\Assets\\Game\\Models\\Level0\\Bed\\thumbnail.png",
+    "E:\\ZhangYunhao_Project04\\Assets\\Game\\Models\\Level0\\Bed\\texture_0_base_color.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-19T09:33:39.354Z"
+}

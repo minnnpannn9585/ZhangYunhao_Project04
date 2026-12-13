@@ -1,0 +1,934 @@
+{
+  "items": [
+    {
+      "id": "R01",
+      "text": "Build it from the theory in this video",
+      "mentions": 1,
+      "basis": "\"Build a harness from the theory in this video\""
+    },
+    {
+      "id": "R02",
+      "text": "Split the development document into these files, in a folder of their own",
+      "mentions": 2,
+      "basis": "\"Change the development document into these files\" \"Put this in a folder of its own\""
+    },
+    {
+      "id": "R03",
+      "text": "This structure is for later projects to use when they need help thinking",
+      "mentions": 1,
+      "basis": "\"Later projects may also use this structure to help thinking\""
+    },
+    {
+      "id": "R04",
+      "text": "The thought chain is for a long, deep line of thought",
+      "mentions": 3,
+      "basis": "\"Help you carry a long line of thought\" \"Help thinking\" \"The thought chain is like a summary; it helps AI think deeply for a long time\""
+    },
+    {
+      "id": "R05",
+      "text": "The thought chain records only important nodes",
+      "mentions": 1,
+      "basis": "\"Record only important nodes\""
+    },
+    {
+      "id": "R06",
+      "text": "Change each weight by the number of times I mention it",
+      "mentions": 1,
+      "basis": "\"Change the weights separately by how many times I mention them\""
+    },
+    {
+      "id": "R07",
+      "text": "Record what I have said in the thought chain",
+      "mentions": 2,
+      "basis": "\"Record the requirements I stated, too\" \"while also recording what I've said\""
+    },
+    {
+      "id": "R08",
+      "text": "Treat the directory as a dictionary, and check it for an entry before writing a function",
+      "mentions": 3,
+      "basis": "\"One of them is a catalog\" \"First check whether this dictionary catalog has a matching entry\" \"The directory is like a dictionary for a knowledge base—whenever a function needs to be written, check the directory to see if there's a corresponding entry.\""
+    },
+    {
+      "id": "R09",
+      "text": "If the entry exists, link to it and expand. If it does not, create a new entry",
+      "mentions": 2,
+      "basis": "\"If it exists, put it in the matching place. If it does not, create a new entry\" \"If there is, link to it and expand; if not, create a new entry.\""
+    },
+    {
+      "id": "R10",
+      "text": "The function library records functions and improves them",
+      "mentions": 2,
+      "basis": "\"Write a feature library, responsible for recording and improving features\" \"The function library is similar to a traditional knowledge base, responsible for recording and improving functions.\""
+    },
+    {
+      "id": "R11",
+      "text": "Where a function lives is given by the directory",
+      "mentions": 1,
+      "basis": "\"Matched by the directory\""
+    },
+    {
+      "id": "R12",
+      "text": "Keep improving and refining features according to my ideas",
+      "mentions": 1,
+      "basis": "\"Keep improving and refining according to my ideas\""
+    },
+    {
+      "id": "R13",
+      "text": "The resource library stores videos and written materials, so a function is easier to carry out",
+      "mentions": 3,
+      "basis": "\"And a reference library\" \"Put it in the reference library, so features are easier to build and so there is a reference\" \"The resource library basically serves as a reference for optimizing function implementation, storing some helpful videos and written materials I've seen on various platforms.\""
+    },
+    {
+      "id": "R14",
+      "text": "Put the summary of this video into the resource library",
+      "mentions": 1,
+      "basis": "\"After you summarize this video, put it in the reference library\""
+    },
+    {
+      "id": "R15",
+      "text": "Spread the features that already exist into this structure",
+      "mentions": 1,
+      "basis": "\"Features that already exist can be spread into these\""
+    },
+    {
+      "id": "R16",
+      "text": "From now on, retrieve in the order I stated",
+      "mentions": 1,
+      "basis": "\"From now on, retrieve in the order I matched up\""
+    },
+    {
+      "id": "R17",
+      "text": "When splitting, follow the development document",
+      "mentions": 1,
+      "basis": "\"Refer to the development document\""
+    },
+    {
+      "id": "R18",
+      "text": "Delete the old development document",
+      "mentions": 1,
+      "basis": "\"Delete the original\""
+    },
+    {
+      "id": "R19",
+      "text": "Put the new structure somewhere easier to see",
+      "mentions": 1,
+      "basis": "\"Put the new one somewhere more visible\""
+    },
+    {
+      "id": "R20",
+      "text": "Level 1 grass needs glow or fireflies. Find models and references first",
+      "mentions": 2,
+      "basis": "\"I want to add some glow or fireflies to the grass of level 1. Find me some models and references\" \"Collect some references and assets for glow, fireflies, and the like\""
+    },
+    {
+      "id": "R21",
+      "text": "Find skybox models and references that are only the star field, like this night sky",
+      "mentions": 4,
+      "basis": "\"Look for a skybox model effect like this (only the star-field part). Also find models and references\" \"And reference material for a pure night sky\" \"Find a fairly dark night sky\" \"A clean sky effect that can sit in a Unity skybox\""
+    },
+    {
+      "id": "R22",
+      "text": "Put this particle, the particle effect only, into level 1 and have a look",
+      "mentions": 1,
+      "basis": "\"Put this particle (only the particle effect) into the project and have a look\" \"Level 1\""
+    },
+    {
+      "id": "R23",
+      "text": "The night sky has no moon",
+      "mentions": 2,
+      "basis": "\"No moon\" \"There is no moon\""
+    },
+    {
+      "id": "R24",
+      "text": "The stars must not be too bright",
+      "mentions": 1,
+      "basis": "\"The stars must not be too bright either\""
+    },
+    {
+      "id": "R25",
+      "text": "Put this moonless dark-star latitude-longitude picture into the level 1 skybox",
+      "mentions": 1,
+      "basis": "\"Put this in\""
+    },
+    {
+      "id": "R26",
+      "text": "Remove the daylight from level 1 as well",
+      "mentions": 1,
+      "basis": "\"The daylight is gone too\""
+    },
+    {
+      "id": "R27",
+      "text": "Spread the star field across the whole sky above the grass",
+      "mentions": 2,
+      "basis": "\"Extend the star-field part to the sky above all the grass\" \"The star field still does not fully cover above the grass. Extend it a bit more\""
+    },
+    {
+      "id": "R28",
+      "text": "Add soft silver-white starlight",
+      "mentions": 1,
+      "basis": "\"Add a soft silver-white starlight effect. It is too dark now\""
+    },
+    {
+      "id": "R29",
+      "text": "Make the firefly particles smaller, closer to the grass, and out of the view",
+      "mentions": 1,
+      "basis": "\"The particles can be smaller, closer to the grass, and they must not block the view\""
+    },
+    {
+      "id": "R30",
+      "text": "Change the star density to about one third of what it is now",
+      "mentions": 1,
+      "basis": "\"There are too many stars. Change the density to about one third of the current density\""
+    },
+    {
+      "id": "R31",
+      "text": "Cut the star density again to half of what it is now",
+      "mentions": 1,
+      "basis": "\"It is still a bit dense. Cut it to half of what it is now\""
+    },
+    {
+      "id": "R32",
+      "text": "Each star has a faint flicker of brightness",
+      "mentions": 1,
+      "basis": "\"Give each star a faint flicker of brightness\""
+    },
+    {
+      "id": "R33",
+      "text": "Find models of a fog effect",
+      "mentions": 1,
+      "basis": "\"Find me some models of a fog effect\""
+    },
+    {
+      "id": "R34",
+      "text": "Find bed models",
+      "mentions": 1,
+      "basis": "\"Find me some bed models\""
+    },
+    {
+      "id": "R35",
+      "text": "Put this wallpaper on the four walls of level 0. Do not put it on the ceiling",
+      "mentions": 1,
+      "basis": "\"Use this as wallpaper on the walls of level 0, except the ceiling\""
+    },
+    {
+      "id": "R36",
+      "text": "Remove the reflection from the ceiling lamp, make a white mesh first, and send it to Meshy later",
+      "mentions": 1,
+      "basis": "\"Work on this lamp some more, remove the reflection, and make a white mesh, so it can be sent to Meshy later\""
+    },
+    {
+      "id": "R37",
+      "text": "The level 1 star field drifts slowly as the player moves forward",
+      "mentions": 1,
+      "basis": "\"Give the star field of level 1 a slow drift that follows the player moving forward, like a real star field\""
+    },
+    {
+      "id": "R38",
+      "text": "Send the bed, pillows, hug pillow, and lamp to Meshy, and place them in level 0",
+      "mentions": 3,
+      "basis": "\"Process these pictures (the bed, the pillows, and the hug pillow), send them to Meshy to model, they go in level 0, and send the earlier lamp to Meshy as well\" \"Place these in the project in the positions shown in the pictures\" \"You did not place the hug-pillow model. Add it too\""
+    },
+    {
+      "id": "R39",
+      "text": "Clear the unexplained white strips on the bed and the hug pillow embedded in it",
+      "mentions": 1,
+      "basis": "\"Clear the unexplained white strips on the bed, and the hug pillow, yourself\""
+    },
+    {
+      "id": "R40",
+      "text": "Change the ceiling to white",
+      "mentions": 1,
+      "basis": "\"Change the ceiling to white\""
+    },
+    {
+      "id": "R41",
+      "text": "Put the lamp on the ceiling",
+      "mentions": 1,
+      "basis": "\"Put the lamp on the ceiling\""
+    },
+    {
+      "id": "R42",
+      "text": "Put the original dim light inside the lamp",
+      "mentions": 1,
+      "basis": "\"Put the original dim light inside the lamp\""
+    },
+    {
+      "id": "R43",
+      "text": "Match the bed's height to this wooden bed. It is too low now",
+      "mentions": 1,
+      "basis": "\"Use this bed's model and height as the reference and improve the bed. The height is too low now\""
+    },
+    {
+      "id": "R44",
+      "text": "Remove both the hug pillow and the pillow from level 0",
+      "mentions": 1,
+      "basis": "\"Remove both the hug pillow and the pillow\""
+    },
+    {
+      "id": "R45",
+      "text": "Find models of a table and of an anime character with rigged motion",
+      "mentions": 1,
+      "basis": "\"Collect some models of tables and of anime characters (including rigged motion)\""
+    },
+    {
+      "id": "R46",
+      "text": "Use this long table as the base mesh, and use Meshy to change the material to the wood grain in the photo",
+      "mentions": 1,
+      "basis": "\"Use this table as the base mesh, and use Meshy to change it to this material, the one I sent you\""
+    },
+    {
+      "id": "R47",
+      "text": "Before writing a material prompt, search for similar pictures, materials, and styles",
+      "mentions": 2,
+      "basis": "\"Remember to search the web for similar pictures, materials, and styles, as a reference for the prompt\" \"Remember to search the web for similar pictures, materials, and styles, as a reference for the prompt\""
+    },
+    {
+      "id": "R48",
+      "text": "Cut the beech bed out of the product photo, make a base mesh, then have Meshy generate it in a beech material",
+      "mentions": 1,
+      "basis": "\"Cut the bed out of this picture first, then build the base mesh, then have Meshy generate the model in the material this bed is likely to use\""
+    },
+    {
+      "id": "R49",
+      "text": "The beech bed replaces the earlier bed in level 0",
+      "mentions": 1,
+      "basis": "\"Put this bed in level 0 in place of the earlier bed\""
+    },
+    {
+      "id": "R50",
+      "text": "Put the teak long table beside the bed",
+      "mentions": 2,
+      "basis": "\"Put this table beside it\" \"Place it sideways beside the bed\""
+    },
+    {
+      "id": "R51",
+      "text": "Make the table a bit larger",
+      "mentions": 1,
+      "basis": "\"Make the table a bit larger\""
+    },
+    {
+      "id": "R52",
+      "text": "Find models of square block objects",
+      "mentions": 1,
+      "basis": "\"Search for models of square block objects. Any object is fine\""
+    },
+    {
+      "id": "R53",
+      "text": "Add this fog to level 1 and try it",
+      "mentions": 1,
+      "basis": "\"Add this fog to level 1 and try it\""
+    },
+    {
+      "id": "R54",
+      "text": "Remove the fog effect from level 1",
+      "mentions": 1,
+      "basis": "\"Remove this effect\""
+    },
+    {
+      "id": "R55",
+      "text": "Collect videos and notes on stronger AI search, and improve the thinking structure from them",
+      "mentions": 1,
+      "basis": "\"Collect videos and notes from the web on how to strengthen AI search, and improve the thinking structure from them\""
+    },
+    {
+      "id": "R56",
+      "text": "Find pictures of anime and game characters. Only the source and the picture",
+      "mentions": 1,
+      "basis": "\"Search the web for good-looking anime characters (from various anime and games). Do not attach the models. Only the source and the picture. At least 10\""
+    },
+    {
+      "id": "R57",
+      "text": "Modeling finds references and asks first, then, from the answer, the white mesh, the prompt, and the model",
+      "mentions": 2,
+      "basis": "\"Let us settle the modeling method first: I state the requirement, you find material and shape references on the web and ask me, you build the white mesh from my answer, you write the prompt, and only then do you build the model\" \"If there is a question, ask me. Do not forget\""
+    },
+    {
+      "id": "R58",
+      "text": "Every modeling job tells the user which information to provide. Treat it as already said",
+      "mentions": 1,
+      "basis": "\"And tell me which information I should provide so you can finish the task better (write this into the document, and from now on treat it as something I have already said)\""
+    },
+    {
+      "id": "R59",
+      "text": "Make the spacesuit shell from white cloth. Do not make the whole suit out of metal",
+      "mentions": 1,
+      "basis": "\"Make the shell from white cloth. Do not make the whole thing out of metal.\" \"When modeling, the body uses white cloth, rough, metalness 0.\""
+    },
+    {
+      "id": "R60",
+      "text": "Use metal only on the brushed-aluminum neck ring, the hard shoulder pieces, and the wrist and pipe connectors",
+      "mentions": 1,
+      "basis": "\"Use metal only on the aluminum ring at the neck, and on the small connectors at the wrists and the pipes.\" \"The neck ring is aluminum. It looks like brushed gray silver, not a polished mirror.\" \"The hard pieces on the shoulders and the neck ring are small areas of metal.\""
+    },
+    {
+      "id": "R61",
+      "text": "The fishbowl is glass, metalness 0, and there is no gold film on the head",
+      "mentions": 1,
+      "basis": "\"The fishbowl is glass.\" \"This time the head is changed to a sealed fishbowl. This gold film is not on the head.\" \"The fishbowl uses glass, metalness 0\""
+    },
+    {
+      "id": "R62",
+      "text": "Size the fishbowl head like a real person's head. The overall proportions must be realistic",
+      "mentions": 1,
+      "basis": "\"These proportions are not realistic enough. The fishbowl head matches a real person's head proportions\""
+    },
+    {
+      "id": "R63",
+      "text": "Increase the figure's height to three metres",
+      "mentions": 1,
+      "basis": "\"Increase the figure's height to three metres\""
+    },
+    {
+      "id": "R64",
+      "text": "Make the hands and feet long and narrow, so it feels non-human",
+      "mentions": 1,
+      "basis": "\"The hands and feet should both be long and narrow, so it feels non-human\""
+    },
+    {
+      "id": "R65",
+      "text": "Add a near-mirror metallic sheen to the clothes",
+      "mentions": 1,
+      "basis": "\"Still add a near-mirror metallic sheen to the clothes\""
+    },
+    {
+      "id": "R66",
+      "text": "Do not leave a thin sheet on the back",
+      "mentions": 1,
+      "basis": "\"Why is there still a thin sheet on the back?\""
+    },
+    {
+      "id": "R67",
+      "text": "The liquid in the bowl needs the look of formalin",
+      "mentions": 1,
+      "basis": "\"The liquid needs the look of formalin\""
+    },
+    {
+      "id": "R68",
+      "text": "If Meshy cannot make the liquid, fill the inside of the sphere with a separate material",
+      "mentions": 1,
+      "basis": "\"If the Meshy model cannot make it, find a way to fill the inside of the sphere with a separate material\""
+    },
+    {
+      "id": "R69",
+      "text": "None of the other fishbowl items mentioned before",
+      "mentions": 1,
+      "basis": "\"None of the other items the fishbowl was said to need\""
+    },
+    {
+      "id": "R70",
+      "text": "Find references, write the prompt, build only after it matches the requirements completely, and write that into the document",
+      "mentions": 4,
+      "basis": "\"Find references, write the prompt, and build only after it matches my requirements completely. Write this into the document\" \"Optimize the prompt again from these, then build and generate\" \"Remember to build and generate by the full process from before\""
+    },
+    {
+      "id": "R71",
+      "text": "The head must be visible in the model",
+      "mentions": 1,
+      "basis": "\"I did not see a head in the model\""
+    },
+    {
+      "id": "R72",
+      "text": "No United States flag",
+      "mentions": 1,
+      "basis": "\"Why did the model come out with a United States flag?\""
+    },
+    {
+      "id": "R73",
+      "text": "Restore the back to a normal human structure. It must not be too flat",
+      "mentions": 3,
+      "basis": "\"The back is too flat as well. The back needs to be restored to a normal human structure\" \"The back matches a normal astronaut model\" \"The back must match a normal human\""
+    },
+    {
+      "id": "R74",
+      "text": "Improve the shoes from a reference",
+      "mentions": 1,
+      "basis": "\"Find a reference for the shoes and improve them too\""
+    },
+    {
+      "id": "R75",
+      "text": "Change the fluid to yellow",
+      "mentions": 1,
+      "basis": "\"Change the fluid to yellow\""
+    },
+    {
+      "id": "R78",
+      "text": "Replace the character in every level with this model, and bind a rig yourself",
+      "mentions": 2,
+      "basis": "\"Replace the character in every level with this model, and bind a rig yourself\" \"Then bind it and put it in the project\" \"If that does not work, you can also bind it with Meshy\""
+    },
+    {
+      "id": "R79",
+      "text": "When stopped, it must be possible to walk around to the front of the character. While walking, the legs must not bend the wrong way",
+      "mentions": 1,
+      "basis": "\"The current view means the player cannot turn the character around to see the front, and the walking animation has a problem with the model's legs\""
+    },
+    {
+      "id": "R76",
+      "text": "Render and edit models with my own Blender",
+      "mentions": 1,
+      "basis": "\"I have Blender. From now on you can render with that and then edit the model\""
+    },
+    {
+      "id": "R77",
+      "text": "A picture you show must be something I can see directly in the conversation",
+      "mentions": 2,
+      "basis": "\"From now on, every picture you show must be something I can see directly here\" \"You did not give me a picture\""
+    },
+    {
+      "id": "R80",
+      "text": "Do not stop before the task is finished",
+      "mentions": 2,
+      "basis": "\"Do not stop executing before the task is completely finished\" \"Do not stop before the task is finished. Write it into the document\""
+    },
+    {
+      "id": "R81",
+      "text": "Check whether the thought chain has gone wrong, and fix it",
+      "mentions": 2,
+      "basis": "\"Check whether the thought chain has gone wrong, and fix it\" \"Check the thought chain and fix the bug\""
+    },
+    {
+      "id": "R82",
+      "text": "The other parts must be exactly the same as the current model",
+      "mentions": 1,
+      "basis": "\"The other parts must be exactly the same as the current model\""
+    },
+    {
+      "id": "R83",
+      "text": "The rigged motion must be normal. It must not be out of place",
+      "mentions": 1,
+      "basis": "\"The rigged motion must be normal. It must not be out of place\""
+    },
+    {
+      "id": "R84",
+      "text": "A backpack is optional",
+      "mentions": 1,
+      "basis": "\"It does not matter whether it has a backpack\""
+    },
+    {
+      "id": "R85",
+      "text": "Copy the front of the chest onto the back, so both sides are the front",
+      "mentions": 1,
+      "basis": "\"Copy the front of the character's chest onto the back, so both sides are the front\""
+    },
+    {
+      "id": "R86",
+      "text": "While walking and jumping, the hands must not stick to the legs",
+      "mentions": 2,
+      "basis": "\"Fix the problem where the hands stick to the legs while walking and jumping\" \"They are still stuck\""
+    },
+    {
+      "id": "R87",
+      "text": "Jumping must not drag the hips",
+      "mentions": 1,
+      "basis": "\"Jumping drags the material on the hips\""
+    },
+    {
+      "id": "R88",
+      "text": "Revert to the newly generated version from before the two rig edits",
+      "mentions": 1,
+      "basis": "\"By the first version I mean the newly generated version from before your two rig edits\""
+    },
+    {
+      "id": "R89",
+      "text": "Weld the model with Meshy, by the earlier standard",
+      "mentions": 1,
+      "basis": "\"Weld the model with Meshy again, by the earlier standard\""
+    },
+    {
+      "id": "R90",
+      "text": "Repair the rig with Meshy. If that fails, rebuild a set of animations",
+      "mentions": 1,
+      "basis": "\"Repair the rig with Meshy. If that fails, rebuild a set of animations\""
+    },
+    {
+      "id": "R91",
+      "text": "Bind a suitable material and make sure it displays correctly",
+      "mentions": 1,
+      "basis": "\"Keep looking for references, bind a suitable material, and make sure it displays correctly\""
+    },
+    {
+      "id": "R92",
+      "text": "Use the large frame as the keyboard frame, put each letter in a copied small frame, and cover the letter with the matching picture when it has a function",
+      "mentions": 1,
+      "basis": "\"The large frame outside is the keyboard frame. Then copy the small frame inside, and put each letter into a small frame. If that letter has a function, it is covered by those arrows and pictures. The eye is blink, the curved arrow is jump, the up, down, left, and right arrows are forward, back, left, and right, and the heart's electrocardiogram is breath\""
+    },
+    {
+      "id": "R93",
+      "text": "Place these keys by the keyboard's structure and positions",
+      "mentions": 1,
+      "basis": "\"By the keyboard's structure and positions\""
+    },
+    {
+      "id": "R94",
+      "text": "Use the new picture as the dialogue background",
+      "mentions": 1,
+      "basis": "\"This is the new dialogue background\" \"This new picture is the one\" 1795333801657.psd"
+    },
+    {
+      "id": "R95",
+      "text": "Add the icon that switches between first person and third person",
+      "mentions": 1,
+      "basis": "\"And the icon that switches between first person and third person\" \"This new picture is the one\""
+    },
+    {
+      "id": "R96",
+      "text": "Redraw the jump icon so it is clearer",
+      "mentions": 1,
+      "basis": "\"And redraw jump (the earlier one was not very clear)\" \"This new picture is the one\""
+    },
+    {
+      "id": "R97",
+      "text": "The keyboard uses my handwritten letters",
+      "mentions": 1,
+      "basis": "\"And you did not use my handwritten letters at all. Add them\""
+    },
+    {
+      "id": "R98",
+      "text": "Shrink the keyboard's outer frame",
+      "mentions": 1,
+      "basis": "\"This frame is too big. It needs to be smaller\""
+    },
+    {
+      "id": "R99",
+      "text": "Change the dialogue text to a handwritten face",
+      "mentions": 1,
+      "basis": "\"Set the dialogue text to a handwritten face\""
+    },
+    {
+      "id": "R100",
+      "text": "Enlarge the keyboard UI as a whole",
+      "mentions": 1,
+      "basis": "\"Enlarge the keyboard UI as a whole\""
+    },
+    {
+      "id": "R101",
+      "text": "Make the keyboard background transparent",
+      "mentions": 1,
+      "basis": "\"Make it a transparent background\""
+    },
+    {
+      "id": "R102",
+      "text": "Darken the color of every UI",
+      "mentions": 1,
+      "basis": "\"All the UI is a bit pale right now. Darken the color overall\""
+    },
+    {
+      "id": "R103",
+      "text": "In level 4, the moving blocks move once each time the player climbs one step",
+      "mentions": 1,
+      "basis": "\"Change the moving blocks in level 4 so they move once each time the player climbs one step\""
+    },
+    {
+      "id": "R104",
+      "text": "Make level 2 eight large Lego bricks of different colors that lock together, and generate them by the full process",
+      "mentions": 1,
+      "basis": "\"The art of level 2 is eight large cube-shaped Lego bricks of different colors, locked together by the shape of Lego bricks. Remember to build and generate by the full process from before\""
+    },
+    {
+      "id": "R105",
+      "text": "Place the inner world in the formalin of the object on the player's head, and enlarge the camera when switching",
+      "mentions": 1,
+      "basis": "\"Place the inner world of level 4 in the formalin of the object on the player's head. It becomes very small, so when switching to the inner world the camera has to be adjusted to enlarge it, broadly like the effect before the change\""
+    },
+    {
+      "id": "R106",
+      "text": "Build the inner-world environment from the look of formalin",
+      "mentions": 1,
+      "basis": "\"Build the broad environment of the inner world from the look of formalin\""
+    },
+    {
+      "id": "R107",
+      "text": "The keyboard blocks are clear boxes engraved with my blue handwritten letters, and most of them are empty",
+      "mentions": 1,
+      "basis": "\"The small blocks that stand for the keyboard are clear boxes, one by one, engraved on the surface with the handwritten letters from my keyboard. They are blue, and most of them are empty\""
+    },
+    {
+      "id": "R108",
+      "text": "A box that has a function holds a specimen. Find them first, then decide together",
+      "mentions": 1,
+      "basis": "\"The ones with a function hold specimens (move: four arms, facing different ways; switch view: a medical lens; breath: a heart; jump: a leg). Find the specimens yourself, and then we decide together\""
+    },
+    {
+      "id": "R109",
+      "text": "The surface world is built from paper. The material comes later. Do not change it now",
+      "mentions": 1,
+      "basis": "\"The surface world is built from sheets of paper. You can put the material directly on the surface. No change is needed now. I will give you the material later\""
+    },
+    {
+      "id": "R110",
+      "text": "The studs on the lower Lego brick must reach into the holes on the upper one",
+      "mentions": 1,
+      "basis": "\"The studs on this Lego did not reach in\""
+    },
+    {
+      "id": "R111",
+      "text": "Try building level 4 first with paper that has no thickness",
+      "mentions": 1,
+      "basis": "\"Try building level 4 first with paper that has no thickness, and see the effect\""
+    },
+    {
+      "id": "R112",
+      "text": "Put the other areas in first and try them, apart from the model",
+      "mentions": 1,
+      "basis": "\"Put the other areas in first and try them, apart from the model\""
+    },
+    {
+      "id": "R113",
+      "text": "Change the level 4 inner world back, and place it far enough that the player cannot see it",
+      "mentions": 1,
+      "basis": "\"Change the inner-world part of level 4 back. Place this area farther away, and make sure the player cannot see it\""
+    },
+    {
+      "id": "R114",
+      "text": "Change the inner-world atmosphere to formalin, and add a little smoke",
+      "mentions": 1,
+      "basis": "\"Then change the overall atmosphere so it is like formalin, and add a little smoke\""
+    },
+    {
+      "id": "R115",
+      "text": "Change the material of the small blocks in the inner world",
+      "mentions": 1,
+      "basis": "\"Change the small-block material and the rest\""
+    },
+    {
+      "id": "R116",
+      "text": "For the level 2 Lego, find references first, have Meshy build it, then change the colors",
+      "mentions": 1,
+      "basis": "\"For level 2 I suggest you search for Lego reference pictures, have Meshy build it, and then change the colors (still the earlier process)\""
+    },
+    {
+      "id": "R117",
+      "text": "If the character's material is missing, generate it again and bind it",
+      "mentions": 1,
+      "basis": "\"The character is still missing its material. If that does not work, have Meshy generate the material again, you bind it, and make sure the character's material and color are fine\""
+    },
+    {
+      "id": "R118",
+      "text": "The Lego reference is a single solid brick. Make the white mesh and write the prompt first, and look for references in more than one place",
+      "mentions": 1,
+      "basis": "\"You should use a single Lego brick as the reference. It must be a cube, solid, exactly as I required. Build the white mesh first, remember to write the prompt, and look for reference pictures in more than one place\""
+    },
+    {
+      "id": "R119",
+      "text": "Move the original inner world of level 4 away",
+      "mentions": 1,
+      "basis": "\"Move the original inner world of level 4 away\""
+    },
+    {
+      "id": "R120",
+      "text": "Change every surface-world platform to a very thin sheet of paper",
+      "mentions": 1,
+      "basis": "\"Change every surface-world platform to a very thin sheet of paper\""
+    },
+    {
+      "id": "R121",
+      "text": "Change the Chinese the player sees in the levels into English",
+      "mentions": 1,
+      "basis": "\"Also replace all the Chinese in the levels with English\""
+    },
+    {
+      "id": "R122",
+      "text": "Turn off the music of level 4 for now",
+      "mentions": 1,
+      "basis": "\"Turn off the music and the blink animation of level 4 for now\""
+    },
+    {
+      "id": "R123",
+      "text": "Turn off the blink animation of level 4 for now",
+      "mentions": 1,
+      "basis": "\"Turn off the music and the blink animation of level 4 for now\""
+    },
+    {
+      "id": "R124",
+      "text": "Damaged text becomes scrambled English letters",
+      "mentions": 1,
+      "basis": "\"Change damaged text to scrambled English letters\""
+    },
+    {
+      "id": "R125",
+      "text": "A damaged keyboard becomes blank",
+      "mentions": 1,
+      "basis": "\"Change a damaged keyboard to blank\""
+    },
+    {
+      "id": "R126",
+      "text": "Replace the earlier button prompts with my handwritten letters",
+      "mentions": 1,
+      "basis": "\"Replace the earlier prompts about the buttons with my handwritten letters\""
+    },
+    {
+      "id": "R127",
+      "text": "Paste out all the text here so I can handwrite it",
+      "mentions": 1,
+      "basis": "\"Paste all the text parts out here. I will finish the handwriting, then send it to you, and you paste these back\""
+    },
+    {
+      "id": "R128",
+      "text": "Replace the jump key with this new, thicker arrow",
+      "mentions": 1,
+      "basis": "\"Replace the jump key with this new, thicker arrow\""
+    },
+    {
+      "id": "R129",
+      "text": "Replace the small block with this block",
+      "mentions": 1,
+      "basis": "\"Replace the small block with this block\""
+    },
+    {
+      "id": "R130",
+      "text": "Add one of my original frames under the keyboard, and put this small block inside it",
+      "mentions": 1,
+      "basis": "\"Add one extra frame of my original kind under the keyboard, and put one small block like this inside it\""
+    },
+    {
+      "id": "R131",
+      "text": "When the small block has a function, cover it with that function's UI",
+      "mentions": 1,
+      "basis": "\"If the small block has a function, cover it with that function's UI\""
+    },
+    {
+      "id": "R132",
+      "text": "Remove the small block's original text description",
+      "mentions": 1,
+      "basis": "\"The original text description can be removed\""
+    },
+    {
+      "id": "R133",
+      "text": "Replace Tab and Space with this hand drawing",
+      "mentions": 1,
+      "basis": "\"And this is the UI for Tab and Space\" \"Please replace all of them\""
+    },
+    {
+      "id": "R134",
+      "text": "Replace level 0's one sentence with this hand drawing",
+      "mentions": 1,
+      "basis": "\"And the UI for level 0's one sentence\" \"Please replace all of them\""
+    },
+    {
+      "id": "R135",
+      "text": "Place the levels directly in the scene, so what is seen matches the start of the game",
+      "mentions": 1,
+      "basis": "\"I remember saying to build directly in the scene, and to make sure what I see matches the game as it runs\""
+    },
+    {
+      "id": "R136",
+      "text": "Turn off objects that are not useful, for now",
+      "mentions": 1,
+      "basis": "\"Turn off the ones that are not useful, for now\""
+    },
+    {
+      "id": "R137",
+      "text": "Bind the handwriting to the level 4 sheets by its content, at one letter size, without scaling each one on its own",
+      "mentions": 1,
+      "basis": "\"Bind these passages directly as picture materials on those thin sheets of level 4\" \"Split them yourself, and keep the letter size the same without scaling the face\" \"Still bind them according to the content inside these words\""
+    },
+    {
+      "id": "R138",
+      "text": "The inner world moves once as a whole each time a new platform is reached, and stays still otherwise",
+      "mentions": 1,
+      "basis": "\"Also change the inner world's movement so the whole world moves once only when the player successfully reaches a new platform. It is mostly static\""
+    },
+    {
+      "id": "R139",
+      "text": "The handwriting must be large and cover the whole sheet. It may repeat",
+      "mentions": 1,
+      "basis": "\"The letters are too small, and they need to cover the whole thing\" \"If that does not work, repeating the picture a few times is fine too\""
+    },
+    {
+      "id": "R140",
+      "text": "The paper needs a paper feel, and it should be a little brighter",
+      "mentions": 1,
+      "basis": "\"And it needs the feel of paper\" \"Make it a little brighter\""
+    },
+    {
+      "id": "R141",
+      "text": "Restore the sphere of the player's head to the look in the video. The other parts stay",
+      "mentions": 1,
+      "basis": "\"Restore the look of the sphere of the player's head to the head in this version. The other parts stay\""
+    },
+    {
+      "id": "R142",
+      "text": "Each time the player walks one cell, the portal cell swaps black and white and moves to another cell",
+      "mentions": 1,
+      "basis": "\"Each time the player character moves one cell, the black-and-white cell that has the portal changes color (black becomes white, white becomes black), and at the same time it switches at random to the position of another cell on the board\""
+    },
+    {
+      "id": "R143",
+      "text": "When the small block on the keyboard moves, the player walks one cell in the same direction",
+      "mentions": 1,
+      "basis": "\"When the small block on the keyboard moves, the player also moves one cell in the direction the small block moved (if that is possible)\""
+    },
+    {
+      "id": "R144",
+      "text": "The player is too tall to enter the doorway. Bring the height down to one that can pass through",
+      "mentions": 1,
+      "basis": "\"The player is too tall now, and cannot enter the doorway\""
+    },
+    {
+      "id": "R145",
+      "text": "Swap in the handwritten sentences of the four levels, in order",
+      "mentions": 1,
+      "basis": "\"These are the texts of the four levels\" \"Match the order of each sentence yourself, then cut the pictures out yourself, and replace the originals with these that I handwrote\""
+    },
+    {
+      "id": "R146",
+      "text": "Delete placeholder text that was not written",
+      "mentions": 1,
+      "basis": "\"There is some placeholder text I did not write either. You can delete it directly\""
+    },
+    {
+      "id": "R147",
+      "text": "Make every hand-drawn part thicker and darker",
+      "mentions": 1,
+      "basis": "\"After that is done, make every part I drew by hand thicker and darker. It cannot be seen clearly now\""
+    },
+    {
+      "id": "R148",
+      "text": "Lighten the lines of the chat-box background a little",
+      "mentions": 1,
+      "basis": "\"Lighten the lines of the chat-box background a little\""
+    },
+    {
+      "id": "R149",
+      "text": "Change every handwritten part to the default printed face",
+      "mentions": 1,
+      "basis": "\"Change every handwritten part of mine to the default printed face, and give every UI a white background, so it can be seen clearly\""
+    },
+    {
+      "id": "R150",
+      "text": "Give the UI a white background color",
+      "mentions": 1,
+      "basis": "\"Change every handwritten part of mine to the default printed face, and give every UI a white background, so it can be seen clearly\""
+    },
+    {
+      "id": "R151",
+      "text": "Level 2 dawn, level 3 afternoon, level 4 dusk, each with a background and the matching light",
+      "mentions": 1,
+      "basis": "\"Give levels 2, 3, and 4 each a background and the matching light (level 2 dawn, level 3 afternoon, level 4 dusk)\""
+    },
+    {
+      "id": "R152",
+      "text": "Put the carried small block in the blank under Space",
+      "mentions": 1,
+      "basis": "\"Put the key the small block is carrying in the blank under the keyboard, under Space\" \"If there is not enough room, the side is fine too\""
+    },
+    {
+      "id": "R153",
+      "text": "Change everything in the thinking structure, including the names, into English",
+      "mentions": 1,
+      "basis": "\"Change all the content in the thinking structure, including the names, into English\""
+    },
+    {
+      "id": "R154",
+      "text": "Rename the four parts, from this description, to thought chain, directory, function library, and resource library",
+      "mentions": 1,
+      "basis": "\"Rename them according to this description.\""
+    },
+    {
+      "id": "R155",
+      "text": "When a function is finished, record how it was made in the function library, so a repeated task can be reused directly",
+      "mentions": 1,
+      "basis": "\"Every time a new function is completed, the process of how it was made is recorded in the library. Repetitive tasks can be directly reused.\""
+    }
+  ]
+}

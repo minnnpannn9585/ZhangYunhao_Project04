@@ -1,0 +1,48 @@
+{
+  "resource": "retexture",
+  "task": {
+    "id": "01a20394-4625-7324-a7f3-b4e4e9b6ad0f",
+    "type": "retexture",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795356382167,
+    "started_at": 1795356382177,
+    "finished_at": 1795356413162,
+    "expires_at": 1795615613162,
+    "task_error": null,
+    "model_urls": {
+      "fbx": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20394-4625-7324-a7f3-b4e4e9b6ad0f/output/model.fbx?Expires=1795615613&Signature=EOgi414O~sajoO5SmadZIDWLyoNTFducXb9Qljk38Mw3ZPT7xF0z2oOb9YZIOm52VTzPo4xlXuyYGngJXrbzYNObKLai5ywavwGfnsSNUaue9UC-1dIMB9qWLEOg9Yz9YW2aZpCDjprR2MfZNCy2KkEUU3EmBVvhDvix~4pzAIwxVosEUs42cpe1RT9FGcNhC-6rZNY9sy8tTVOTwgKfkSsXTrvmY3gnzK44hg3QdgAUfUZE5yoB5EpzFG1~0K53sjrvY2ZHjp93mPGmYFGXPLqHHyJr3W06IV5IkhNKBKvjePidCu5EeCox9GxoMr1cQBkHNIFME13MtXspV4mDKA__&Key-Pair-Id=K2MC024MMSBJRB"
+    },
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20394-4625-7324-a7f3-b4e4e9b6ad0f/output/texture_0.png?Expires=1795615613&Signature=hnhCFtxVEablJvj4V23CE-afV2PgC9-jMsiwNJ~1C0MT9-kNoit1AgEzYXw9wQA0lx6Cj80Shnfd5pO9pqpKHazjwQ7byjoegHsbpfsr0Rhms2nbxP8G1vblFt7rP8t0obC34fPaXKOMqF1RSQlTWQZLfpRG6tv51U7QAK-Sh9fYFzND0vctTfzI1c4RQAeK3PXVgdRA98c3PSqWKXMygDglVrU3WMMN3o7S1U4pgQatGexkAChYA0SgG3QoBye5SRl5VqVw6fScSTYotrcGJQ5daGF6T0UV-gT5VhnFnR4F6u0Pnj6dPo9SHizMm1yRAg4ctveJDO3q1HtMQGeRqg__&Key-Pair-Id=K2MC024MMSBJRB",
+        "metallic": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20394-4625-7324-a7f3-b4e4e9b6ad0f/output/texture_0_metallic.png?Expires=1795615613&Signature=T5afPJnONITFQB0I~u6l1k43LHPJJ5mxLrezBBeUMuKrQLZSeMo08zKPjleyQnetOtBiiP0t7jqetUg3qN-9Cow0pbQXEhQZmunH~SEHaX4MnvoE2vrOAxOInAzLXOS5Hk-cvPCNm6XoZ5bzXpao3p~7xr1uUAlAR1jSSxR4DPcISQwXPRg5sMbOX3AzCDjNMk2PQxW6GlrPkVRg9i1k8gMPgkc8CrFCkowwmycHwJK8EKVS7ZcExEvhb6s1ELOZVTLNchIDT8Ia7anmSwATrOwV2e-UBOms0M841CpQBfOxw4RZlA~CQHFuyvU3jcpX01HjY0R-TdGGey59Hv5jTQ__&Key-Pair-Id=K2MC024MMSBJRB",
+        "normal": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20394-4625-7324-a7f3-b4e4e9b6ad0f/output/texture_0_normal.png?Expires=1795615613&Signature=k5zG6WuPyTJsLEAAvwHVS3ASdnDCY-htBmXB5tunn65hzP8IXJpAsxmfH-s3BiqZNIrcFqMvosKCsehn96Ab3Esrh3YHDXcQ6ZY1RyN47dgcus3t9tLbq9JoM3trekXHSPIUoR8nhe3s3v0-nPLp6KwzPssepFOfRl-GrWppLaIbRa4Lm-3vwtTfLVaZuHi6~PKxF7fkiTaqSuwTHJWmpGtz0KYsC1YwvpRNx57Gko8vX89eE23gNw1b9ke08RXy3dMauqU5nMluXRGsWo0Zqf72B~erS~6mtY3PAmaPYr05Os9kc8Bhqy3ge~Sb2y6RHKFqdO2lh3emh5pGcWWcJQ__&Key-Pair-Id=K2MC024MMSBJRB",
+        "roughness": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20394-4625-7324-a7f3-b4e4e9b6ad0f/output/texture_0_roughness.png?Expires=1795615613&Signature=EmJLTLTqEr-ACYcqBP8ONdCxm5CHjTgbrHk5YxposeUCSchmpJpRjYhjeabOYDY4JH-IGanbiKdkD1QwQUUMD2PfiY8Kq-nf7LwYLZTZOJSmbtaDt7Vf9rSZstJg9v3xoNLl3t5bgPD6--1rKuws4~VV~Iwfv4YHS1SvjKG91MMiqZRKzPBT~m~WH21CKr2I17LdejAQPluN05KplfbIJUkXaR4DaXgC3Lx3oVV-0riEx6IS~o0xcdkfpcZgu4DrXlsB7-G4bbFKxGWYQ6zuB7Dgp0TBC6EvGNrsGtbRhqWLWJqlIO9UyvLgeDp3TauAEoTsCi01FsKiUMWdzpUNQA__&Key-Pair-Id=K2MC024MMSBJRB"
+      }
+    ],
+    "thumbnail_url": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20394-4625-7324-a7f3-b4e4e9b6ad0f/output/preview.png?Expires=1795615613&Signature=KTpbbZy9~dYfodeIpfA1wQIFp0h0Jdz31jrFwldes-5CLyPP5iRnBdV6UY1brgt87MAhgLgBMLRqwAI9b1RYqTtLe7Xz8R84NkVuxAzvGgcaIu~Ez2zB~xKOChOSjwLlirCpaJUWt7up9pmUMAUbuYl2R9bu00YcKdHsPgBUMitK7r2aGq4yk8RojhqABCrZAKa6N5txaShjJclRFwPZBJsGe6Um2H4TuABPJouOyr7PyWtbRallVKKg7o8MW1Dk9UeV09zYS5lSJGCMFeH4AKzuWxLtLXSg-pmgubv2CXR2CAWRvtHb4gt6RDabCKfQULxce6MEA6GGE7ENoeyhEQ__&Key-Pair-Id=K2MC024MMSBJRB",
+    "consumed_credits": 10,
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "text_style_prompt": "Cold white mirror-finish metal spacesuit with smooth panels. No flag, no patches, no stripes, no text, no logos. The head is an opaque amber formalin sphere inside a clear glass bowl. No face, no fish, no plants.",
+    "image_style_url": "",
+    "art_style": "realistic",
+    "object_prompt": "",
+    "style_prompt": "",
+    "negative_prompt": "",
+    "model_url": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20394-4625-7324-a7f3-b4e4e9b6ad0f/output/model.glb?Expires=1795615613&Signature=RutErvJQQ9c0c9y2m8aSFJjggLf4367H0TC-JjOKtQ2c11~R8UVkOjs02rVkGEztsVMoBhaAVi1HwvBdfW83mGOViUhVf2Wxkxi8e7qGG7C4ieznAolPLBopcxoEdukj9J9QXEWop~vEVipNanCJe1dIebyWDeevPP-A7bAM8nw5lwKEVyMVafVc4NIqhv3aZQbFwS1r-uKIQ7evVdJJKCyHC8Lhcu4~xvuzU33a0jILWjs~ppbUnRFfoIfKQBIEsm-gXTNrSeYYrsgl3l2wumrAqHn6RhT4SwTaV~gbFKXV5-oggrGUuJ41Rka4IualIOyv1UYTLsmpHaa8nOmk7w__&Key-Pair-Id=K2MC024MMSBJRB"
+  },
+  "saved_files": [
+    "E:\\ZhangYunhao_Project04\\_参考预览\\模型\\鱼缸宇航员重贴\\model.fbx",
+    "E:\\ZhangYunhao_Project04\\_参考预览\\模型\\鱼缸宇航员重贴\\thumbnail.png",
+    "E:\\ZhangYunhao_Project04\\_参考预览\\模型\\鱼缸宇航员重贴\\texture_0_base_color.png",
+    "E:\\ZhangYunhao_Project04\\_参考预览\\模型\\鱼缸宇航员重贴\\texture_0_metallic.png",
+    "E:\\ZhangYunhao_Project04\\_参考预览\\模型\\鱼缸宇航员重贴\\texture_0_normal.png",
+    "E:\\ZhangYunhao_Project04\\_参考预览\\模型\\鱼缸宇航员重贴\\texture_0_roughness.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-22T14:07:13.123Z"
+}

@@ -1,0 +1,14 @@
+---
+description: The thinking structure's retrieval order outranks other project notes
+alwaysApply: true
+---
+
+# Read the thinking structure first
+
+Before changing this project, read in the order at the start of `Assets/ThinkingStructure/Directory.md`: the thought chain, the directory, the matching file in the function library, and a reference only when one is needed. When you do not yet know which file to open, follow `Assets/ThinkingStructure/Search.md`, run `search.py`, and open only the files it names.
+
+Sentences in `Assets/ThinkingStructure/FunctionLibrary` are the original development document. Each sentence stands. They outrank habit, convenience, and this rule. If the function file and the code disagree, or a number or a step is missing, stop and ask. Do not guess.
+
+Each job lives in only one row of `Assets/ThinkingStructure/FunctionLibrary/Responsibilities.md`. Before writing a function, check `Assets/ThinkingStructure/Directory.md`. If the entry exists, link to it and expand only that file. If it does not, add the entry first, then write the new file.
+
+When the work is finished, append the important node to `Assets/ThinkingStructure/ThoughtChain.md` and append one entry to `项目介绍与修改日志.md`. When the user mentions an existing requirement again, change the count in `Assets/ThinkingStructure/weights.json` by the algorithm in the thought chain, and run `Assets/ThinkingStructure/update_weights.py`.

@@ -1,0 +1,53 @@
+{
+  "resource": "text-to-3d",
+  "task": {
+    "id": "01a20391-bcca-708b-88ef-e9339b662c35",
+    "type": "text-to-3d-preview",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795356214480,
+    "started_at": 1795356214493,
+    "finished_at": 1795356231758,
+    "expires_at": 0,
+    "task_error": null,
+    "model_urls": {
+      "fbx": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20391-bcca-708b-88ef-e9339b662c35/output/model.fbx?Expires=4948905600&Signature=hPypnevaQ8A8iNb6tL9hlQahR1Go2oxlZmRG8k-cGS~D9ZdXD-Dt6UNGLfSyjRJCbkAFNiPZK1oUX2IqXNG9gdFlPoG~xPLMHVLqmpoZsmcL07AW~41SHOp3zaWQICSOehk4Dj7JpnumqoB2DG1G5wivPUg89WnhNE13t4Mq9p1p5CKbVpHS9ypi2lU2x~4ifFTSuh8Ww52U~rgKf3RTG4M8J0L2kI4VjiBBtqrFShx5cKVz2hX5Llt6GdU63~Mco0N9GBkaWy~iAnz94iR~LnoqJPs40h3tDfTUJ2nXVLr0X8EHIWqD09~VePSbkH-MkdClzIRJmaonARDcO3HCQA__&Key-Pair-Id=K2MC024MMSBJRB"
+    },
+    "texture_urls": [],
+    "thumbnail_url": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20391-bcca-708b-88ef-e9339b662c35/output/preview.png?Expires=4948905600&Signature=q2cS3NVh6bunika7372jiMAQNREfwKICiCCHoeS7vzjFrnwsUFjRAhyTzKKkfa1qWtMcehfXYMkndq~HzYGg7U1clg04ruSDWvLdekQh4T2uL64ZCVSxWz5a~d0AspgcWjNQq7PxBZqLJt42D6fuT~9cBg3oOyMtSkpxd-iAM7pPumaUwPqJfZHj0Wysv9OPXiNli5lZhvyC9vYPnNzTEUF-iPUrxvIR~8uRUYZ4ysr35YSo8eq-x1Z5QkAdax7D0Mz9xcceA65bArzM~SBto3H8riXdm4X-6qoquYCr2DD22nPZvH0blrSx2Cm7fs98~AmmVYScpFV0HaOLTg8QmQ__&Key-Pair-Id=K2MC024MMSBJRB",
+    "consumed_credits": 5,
+    "prompt": "One cube-shaped plastic building brick, width depth and height equal. The top is a flat face with a 4 by 4 grid of round studs. The bottom is open and hollow, with round tubes inside lined up under the studs so another brick's studs can plug in. Smooth solid plastic. No logo, no letters, no stickers, no minifigure. A single brick, not a pile.",
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "mode": "preview",
+    "model_type": "smart-topology",
+    "seed": 178663208,
+    "input": {
+      "ai_model": "meshy-t2.5",
+      "mode": "preview",
+      "model_type": "smart-topology",
+      "prompt": "One cube-shaped plastic building brick, width depth and height equal. The top is a flat face with a 4 by 4 grid of round studs. The bottom is open and hollow, with round tubes inside lined up under the studs so another brick's studs can plug in. Smooth solid plastic. No logo, no letters, no stickers, no minifigure. A single brick, not a pile.",
+      "target_formats": [
+        "fbx"
+      ],
+      "target_polycount": 8000
+    },
+    "output": {
+      "seed": 178663208,
+      "model_urls": {
+        "fbx": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20391-bcca-708b-88ef-e9339b662c35/output/model.fbx?Expires=4948905600&Signature=hPypnevaQ8A8iNb6tL9hlQahR1Go2oxlZmRG8k-cGS~D9ZdXD-Dt6UNGLfSyjRJCbkAFNiPZK1oUX2IqXNG9gdFlPoG~xPLMHVLqmpoZsmcL07AW~41SHOp3zaWQICSOehk4Dj7JpnumqoB2DG1G5wivPUg89WnhNE13t4Mq9p1p5CKbVpHS9ypi2lU2x~4ifFTSuh8Ww52U~rgKf3RTG4M8J0L2kI4VjiBBtqrFShx5cKVz2hX5Llt6GdU63~Mco0N9GBkaWy~iAnz94iR~LnoqJPs40h3tDfTUJ2nXVLr0X8EHIWqD09~VePSbkH-MkdClzIRJmaonARDcO3HCQA__&Key-Pair-Id=K2MC024MMSBJRB"
+      },
+      "thumbnail_url": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a20391-bcca-708b-88ef-e9339b662c35/output/preview.png?Expires=4948905600&Signature=q2cS3NVh6bunika7372jiMAQNREfwKICiCCHoeS7vzjFrnwsUFjRAhyTzKKkfa1qWtMcehfXYMkndq~HzYGg7U1clg04ruSDWvLdekQh4T2uL64ZCVSxWz5a~d0AspgcWjNQq7PxBZqLJt42D6fuT~9cBg3oOyMtSkpxd-iAM7pPumaUwPqJfZHj0Wysv9OPXiNli5lZhvyC9vYPnNzTEUF-iPUrxvIR~8uRUYZ4ysr35YSo8eq-x1Z5QkAdax7D0Mz9xcceA65bArzM~SBto3H8riXdm4X-6qoquYCr2DD22nPZvH0blrSx2Cm7fs98~AmmVYScpFV0HaOLTg8QmQ__&Key-Pair-Id=K2MC024MMSBJRB",
+      "alpha_thumbnail_url": null,
+      "texture_urls": []
+    }
+  },
+  "saved_files": [
+    "E:\\ZhangYunhao_Project04\\_参考预览\\模型\\乐高方块\\model.fbx",
+    "E:\\ZhangYunhao_Project04\\_参考预览\\模型\\乐高方块\\thumbnail.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-22T14:05:48.049Z"
+}

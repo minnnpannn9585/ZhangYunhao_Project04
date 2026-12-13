@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a1ee7a-79fe-7154-8d09-359257426e3b",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795002366717,
+    "started_at": 1795002366728,
+    "finished_at": 1795002386983,
+    "expires_at": 1795261586983,
+    "image_urls": [
+      "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/uploads/image_01a1ee7a-79fe-7154-8d09-359257426e3b_0.png?Expires=1795261586&Signature=BC2tlmfj4n7TfS4~meE2o9mO~xHwhQjojJj6Ajgit1RlwSX0aVJiM~GbSeLZ0us70SHs3tL3XDizI5OuUtYHBrkSP-dIxUz1DVxyz4l4TEmuuVEd5dx5KsQtz4YZEYEHOjeDPsDtswUXzoGjDdSCtvnGa3n5dch6k1bpS1HrxUmwt-d1a2R0mxw7xNkT4VrHzlAwGTwOpWBdTho7j-CQpHnz8Gi6WGbgLWlSDoySUplq7gaTciIJ7oEVcXUS~3N8kX-DXEcaOBcmWukE7dh2ls4juc4kXhxSfiAx4oiyFA0vpXGYkXn3biILU1GF4f6vtwYM67u3oB0Wc4LzVT~OhQ__&Key-Pair-Id=K2MC024MMSBJRB"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Architectural scale model, high three-quarter view, whole building in frame, plain dark background, soft studio light. Exactly 25 identical square white-marble rooms in a 5 by 5 grid, five rooms on each side. Every room is the same: four equal round arches, one centered on each wall, a groin vault, and a fluted column with a plain square capital and a square plinth at each corner. Neighboring rooms share that corner column, so one column stands between rooms, never two columns side by side. No pediment, no triangular roof, no portico, no single hall, no statue, no people, no landscape."
+  },
+  "saved_files": [
+    "E:\\ZhangYunhao_Project04\\_参考预览\\temple-grid.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-18T11:46:45.932Z"
+}

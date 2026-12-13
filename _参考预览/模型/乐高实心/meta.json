@@ -1,0 +1,53 @@
+{
+  "resource": "text-to-3d",
+  "task": {
+    "id": "01a203aa-76f7-7092-9d3d-75ff9380fbab",
+    "type": "text-to-3d-preview",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795357834918,
+    "started_at": 1795357834930,
+    "finished_at": 1795357850822,
+    "expires_at": 0,
+    "task_error": null,
+    "model_urls": {
+      "fbx": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a203aa-76f7-7092-9d3d-75ff9380fbab/output/model.fbx?Expires=4948905600&Signature=qWu1IQBf-HY7q3GnK7Gi7i3gjE4S1UuALfNY23tnBBr7kh7Of95qAGkIgLO3O~72~e5CXFkxC9Dd7YaRmH8J9Q7oGGAEyffp5Cw~JTDx5RVIVvYI8cGJBN5sFbqzNLwI8nTDj0LIsRITNwjhvVacybdrwwABzw~AHmCBKHc2m8qxf9FlQmluoj2BQ2q-Mx-s~AnGG8VuUbsJDxiFJD4kGBGcfoGODXmMuGHeqZcxR69muGKBvycxkIiQyD2Jb4l9~P4nZI87yqe8hZaG71QEZUYoUdk4~1Mq3Ha~8GR4XpXzGdsjbsbK4EKYl-aXLk220v2eG21SHuZVgvCyGfHvrA__&Key-Pair-Id=K2MC024MMSBJRB"
+    },
+    "texture_urls": [],
+    "thumbnail_url": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a203aa-76f7-7092-9d3d-75ff9380fbab/output/preview.png?Expires=4948905600&Signature=i0WIlwpMvFhUROoBFjGJYt7y76KU8Fjy3Mp3ORnFq7aC-wkK32803kCWwFlsxKvtI0mHOaNlBH2fRSU9Q~VdXdeKLUqL6xGO30RQjEx8Fc9-Gp5YwpKdNUgv~DIay0gCgkdYtZlg8syDZPtUEkUkTx0IUabujX2YTfXBj2AH~vkcO8SCd5q2iN5pitKvJsXUeSt93jWc~YnTCAcTbCpYo0XLcxH20jae2~TuZLZUQ8sLDTiK4yT71~AnujgB4h9oqBDR6KFy3Rj0xtCZwunHSYcQn8pixDW5wqHFNlDXbFfnW0M8LbFUf1L66vq-6hKTIqMwfDc44WE7uKph6zAgbA__&Key-Pair-Id=K2MC024MMSBJRB",
+    "consumed_credits": 5,
+    "prompt": "One single solid cube-shaped plastic building brick. Width, depth and height of the body are equal. All four side walls are solid, with no windows and no holes. The top face has a 4 by 4 grid of round studs. The bottom is one rectangular cavity, not open sides, with a 3 by 3 grid of hollow round tubes inside. Another brick's studs plug into that cavity. No logo, no letters, no stickers, no minifigure. One brick, not a pile.",
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "mode": "preview",
+    "model_type": "smart-topology",
+    "seed": 2767042343,
+    "input": {
+      "ai_model": "meshy-t2.5",
+      "mode": "preview",
+      "model_type": "smart-topology",
+      "prompt": "One single solid cube-shaped plastic building brick. Width, depth and height of the body are equal. All four side walls are solid, with no windows and no holes. The top face has a 4 by 4 grid of round studs. The bottom is one rectangular cavity, not open sides, with a 3 by 3 grid of hollow round tubes inside. Another brick's studs plug into that cavity. No logo, no letters, no stickers, no minifigure. One brick, not a pile.",
+      "target_formats": [
+        "fbx"
+      ],
+      "target_polycount": 15000
+    },
+    "output": {
+      "seed": 2767042343,
+      "model_urls": {
+        "fbx": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a203aa-76f7-7092-9d3d-75ff9380fbab/output/model.fbx?Expires=4948905600&Signature=qWu1IQBf-HY7q3GnK7Gi7i3gjE4S1UuALfNY23tnBBr7kh7Of95qAGkIgLO3O~72~e5CXFkxC9Dd7YaRmH8J9Q7oGGAEyffp5Cw~JTDx5RVIVvYI8cGJBN5sFbqzNLwI8nTDj0LIsRITNwjhvVacybdrwwABzw~AHmCBKHc2m8qxf9FlQmluoj2BQ2q-Mx-s~AnGG8VuUbsJDxiFJD4kGBGcfoGODXmMuGHeqZcxR69muGKBvycxkIiQyD2Jb4l9~P4nZI87yqe8hZaG71QEZUYoUdk4~1Mq3Ha~8GR4XpXzGdsjbsbK4EKYl-aXLk220v2eG21SHuZVgvCyGfHvrA__&Key-Pair-Id=K2MC024MMSBJRB"
+      },
+      "thumbnail_url": "https://assets.meshy.cn/8c8cf7c0-09d5-48c4-8884-94575092df37/tasks/01a203aa-76f7-7092-9d3d-75ff9380fbab/output/preview.png?Expires=4948905600&Signature=i0WIlwpMvFhUROoBFjGJYt7y76KU8Fjy3Mp3ORnFq7aC-wkK32803kCWwFlsxKvtI0mHOaNlBH2fRSU9Q~VdXdeKLUqL6xGO30RQjEx8Fc9-Gp5YwpKdNUgv~DIay0gCgkdYtZlg8syDZPtUEkUkTx0IUabujX2YTfXBj2AH~vkcO8SCd5q2iN5pitKvJsXUeSt93jWc~YnTCAcTbCpYo0XLcxH20jae2~TuZLZUQ8sLDTiK4yT71~AnujgB4h9oqBDR6KFy3Rj0xtCZwunHSYcQn8pixDW5wqHFNlDXbFfnW0M8LbFUf1L66vq-6hKTIqMwfDc44WE7uKph6zAgbA__&Key-Pair-Id=K2MC024MMSBJRB",
+      "alpha_thumbnail_url": null,
+      "texture_urls": []
+    }
+  },
+  "saved_files": [
+    "E:\\ZhangYunhao_Project04\\_参考预览\\模型\\乐高实心\\model.fbx",
+    "E:\\ZhangYunhao_Project04\\_参考预览\\模型\\乐高实心\\thumbnail.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-22T14:31:02.086Z"
+}
